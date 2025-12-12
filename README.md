@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arduino Maker Lab 🚀
 
-## Getting Started
+Uma plataforma interativa de aprendizado de Arduino projetada para pais e filhos aprenderem eletrônica e programação juntos.
 
-First, run the development server:
+![Arduino Maker Lab](/assets/dashboard-preview.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🌟 Funcionalidades
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Trilha de Aprendizado**: 12 projetos progressivos, do piscar um LED até robótica básica.
+- **Sistema de Gamificação**: Níveis, progresso e conquistas para manter a motivação.
+- **Guias Visuais**: Instruções passo a passo com diagramas de montagem claros.
+- **Editor de Código Integrado**: Área "Hackeável" para modificar e copiar código C++ diretamente no navegador.
+- **Integração com Vídeo**: Tutoriais em vídeo embutidos para cada projeto.
+- **Inventário Digital**: Gerenciamento de peças para saber o que você tem em mãos.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tecnologias
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Linguagem**: [TypeScript](https://www.typescriptlang.org/)
+- **Estilização**: [Tailwind CSS](https://tailwindcss.com/)
+- **Componentes**: [shadcn/ui](https://ui.shadcn.com/)
+- **Ícones**: [Lucide React](https://lucide.dev/)
+- **Markdown**: Renderização de conteúdo rica com `react-markdown`.
 
-## Learn More
+## 🚀 Como Rodar Localmente
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/gabrielvaz/arduino-learning.git
+   cd arduino-learning
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Instale as dependências:**
+   ```bash
+   npm install
+   # ou
+   pnpm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Rode o servidor de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+4. **Acesse:** Abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📦 Deploy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto é otimizado para deploy na [Vercel](https://vercel.com).
+
+1. Faça um Fork ou Push deste repositório para o seu GitHub.
+2. Crie um novo projeto na Vercel e importe o repositório.
+3. As configurações padrões do Next.js devem funcionar automaticamente.
+4. Clique em **Deploy**.
+
+## 📚 Estrutura do Projeto
+
+- `/app`: Páginas e rotas da aplicação.
+- `/components`: Componentes React reutilizáveis (UI, Editor, Player).
+- `/content`: Arquivos Markdown com o conteúdo das aulas e projetos.
+- `/lib`: Utilitários e lógica de negócio (Gerenciamento de progresso, dados).
+- `/public`: Ativos estáticos (Imagens, SVGs).
+
+## 🤝 Contribuição
+
+Sinta-se à livre para abrir issues ou enviar Pull Requests com melhorias para o conteúdo ou para a plataforma!
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
